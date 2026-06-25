@@ -1,0 +1,74 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# MongoDB
+*.mongodb
+
+# Build folders
+dist/
+build/
+
+# Vite
+.vite/
+
+# Coverage
+coverage/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# React
+.eslintcache
+
+# Node
+package-lock.json.bak
+yarn.lock.bak
+
+# Generated files
+*.tgz
+
+# Testing
+.nyc_output/
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Misc
+*.swp
+*.swo
